@@ -10,7 +10,7 @@ apt install dnsutils
 
 # router 192.168.0.1
 ./dnsproxy -u 192.168.0.1
-./dnsproxy -u 192.168.0.1 --strip-ech
+./dnsproxy -u 192.168.0.1 -v --strip-ech
 
 dig -t https defo.ie @127.0.0.1
 
