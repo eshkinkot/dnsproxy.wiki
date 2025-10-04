@@ -8,7 +8,9 @@ make go-check
 
 apt install dnsutils
 
-./dnsproxy -u 192.168.0.1 # router
+# router 192.168.0.1
+./dnsproxy -u 192.168.0.1
+./dnsproxy -u 192.168.0.1 --strip-ech
 
 dig -t https defo.ie @127.0.0.1
 
